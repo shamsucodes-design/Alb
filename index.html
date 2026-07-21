@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Professor Joshua Alabi — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container nav-inner">
+            <div class="brand">Professor <span class="logo-name">Joshua Alabi</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="board.html">Board</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-inner">
+            <h1 class="hero-title">Professor Joshua Alabi</h1>
+            <p class="hero-subtitle">Leading with Elegance in Education & Research</p>
+            <div class="hero-roles">
+                <span id="typed"></span>
+            </div>
+            <div class="cta">
+                <a class="btn primary" href="#work">Explore Work</a>
+                <a class="btn ghost" href="#contact">Connect</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="grid">
+                    <div class="about-text">
+                        <h2>About</h2>
+                        <p>Professor Joshua Alabi is a Ghanaian academic, administrator, and former politician born on 1
+                            March 1958 in Accra. He is widely known for his leadership in higher education, having
+                            served
+                            as the first Vice-Chancellor of the University of Professional Studies, Accra (UPSA) from
+                            2012 to 2016, after earlier roles as Rector and Pro-Rector.</p>
+                        <p>His career spans decades of service in teaching, institutional development, public
+                            administration,
+                            and board leadership. He also served as a Member of Parliament for the Krowor Constituency
+                            and
+                            held ministerial roles in the Greater Accra and Northern Regions during his political
+                            career.</p>
+                        <p>He trained in accountancy and marketing, later earning postgraduate qualifications in
+                            Industrial Economics and International Marketing, and built a reputation for transforming
+                            institutions through disciplined leadership and strategic vision.</p>
+                        <p>His contributions have also extended to sports administration, consumer advocacy, and
+                            national boards, reflecting a career shaped by service, scholarship, and public impact.</p>
+                        <ul class="key-points">
+                            <li>Former Vice-Chancellor of UPSA</li>
+                            <li>Former Member of Parliament</li>
+                            <li>Educator, statesman, and strategic leader</li>
+                        </ul>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="card-inner">
+                            <div class="portrait">
+                                <img src="OIP.webp" alt="Portrait of Professor Joshua Alabi" class="portrait-img">
+                            </div>
+                            <div class="card-content">
+                                <h3>Experience & Impact</h3>
+                                <p>He has contributed to education, governance, and public service across Ghana,
+                                    building a
+                                    reputation for strategic leadership, academic excellence, and institutional
+                                    transformation.</p>
+                                <a class="btn" href="#contact">Hire / Invite</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="biography" class="section biography">
+            <div class="container">
+                <h2>Biography</h2>
+                <div class="bio-grid">
+                    <article class="bio-card">
+                        <h3>Early Life & Education</h3>
+                        <p>Born on 1 March 1958 in Accra, Professor Joshua Alabi grew up in a family background that
+                            shaped his values of discipline, service, and hard work. He trained in accountancy and
+                            marketing before pursuing further studies in Industrial Economics and International
+                            Marketing.</p>
+                    </article>
+                    <article class="bio-card">
+                        <h3>Leadership Roles</h3>
+                        <p>He served as a Member of Parliament for the Krowor Constituency and held ministerial
+                            responsibilities in the Greater Accra and Northern Regions. Later, he became a prominent
+                            figure in higher education leadership as Rector, Pro-Rector, and first Vice-Chancellor of
+                            UPSA.</p>
+                    </article>
+                    <article class="bio-card">
+                        <h3>Achievements</h3>
+                        <p>Throughout his career, he has been recognized for institutional transformation, public
+                            service,
+                            and contributions to education, governance, and national development. His work has also
+                            extended into sports administration, consumer advocacy, and board leadership.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="section work">
+            <div class="container">
+                <h2>Selected Works</h2>
+                <div class="gallery">
+                    <article class="card reveal">
+                        <h4>Leadership Framework</h4>
+                        <p>Framework for inclusive institutional leadership and governance.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h4>Curriculum Reform</h4>
+                        <p>Programs that align academic excellence with societal needs.</p>
+                    </article>
+                    <article class="card reveal">
+                        <h4>Publications</h4>
+                        <p>Peer-reviewed research and thought leadership across disciplines.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>For speaking engagements or collaborations, reach out below.</p>
+                <form class="contact-form" onsubmit="event.preventDefault(); sendContact();">
+                    <input name="name" placeholder="Your name" required>
+                    <input name="email" type="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Message" required></textarea>
+                    <button class="btn primary" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© <span id="year"></span> Professor Joshua Alabi — All rights reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+/* Page-specific styles for board.html */
+.board-hero {
+    display: flex;
+    gap: 2rem;
+    align-items: center
+}
+
+.board-image {
+    flex: 0 0 360px;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform .35s ease, box-shadow .35s ease
+}
+
+.board-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1);
+    transition: transform .45s ease
+}
+
+.board-image:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6)
+}
+
+.board-image:hover img {
+    transform: scale(1.06)
+}
+
+.board-info {
+    flex: 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+    padding: 1.6rem;
+    border-radius: 12px
+}
+
+.board-info h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem
+}
+
+.board-info h3 {
+    margin: .4rem 0;
+    color: var(--gold)
+}
+
+.board-info p {
+    color: var(--muted);
+    margin-top: .8rem
+}
+
+.board-info .muted {
+    color: rgba(191, 184, 176, 0.9)
+}
+
+.info-cta {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.8rem
+}
+
+.board-info:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    transition: all .35s ease
+}
+
+@media(max-width:880px) {
+    .board-hero {
+        flex-direction: column
+    }
+
+    .board-image {
+        width: 100%;
+        max-width: 420px
+    }
+
+    .board-info {
+        width: 100%
+    }
+}
